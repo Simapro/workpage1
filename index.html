@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>רלוונטיות בעולם החדש – דף עבודה</title>
+
+  <style>
+    :root{
+      --dark-blue:#323B58;
+      --plum:#6F3857;
+      --mauve:#C08189;
+      --line:#DAD7E0;
+      --paper:#ffffff;
+      --bg:#f6f4f7;
+    }
+
+    *{ box-sizing:border-box; }
+
+    body{
+      margin:0;
+      background: var(--bg);
+      font-family: Calibri, "Heebo", "Assistant", Arial, sans-serif;
+      color: var(--dark-blue);
+    }
+
+    .page{
+      max-width: 900px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+
+    /* מסגרת הדף */
+    .sheet{
+      background: var(--paper);
+      border: 3px solid var(--plum);
+      border-radius: 18px;
+      padding: 0;
+    }
+
+    /* באנר עליון */
+    .banner{
+      background: linear-gradient(90deg, var(--plum), var(--mauve));
+      color:#fff;
+      padding: 22px 24px;
+      border-radius: 14px 14px 0 0;
+      text-align: center;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+    }
+
+    .content{
+      padding: 26px 26px 30px;
+    }
+
+    /* כותרות סעיפים */
+    .section{
+      margin-top: 28px;
+    }
+
+    .section-title{
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--plum);
+      margin-bottom: 14px;
+      border-bottom: 2px solid var(--line);
+      padding-bottom: 6px;
+    }
+
+    /* אדיג׳ס – ריבועים */
+    .adizes{
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 10px;
+      max-width: 420px;
+    }
+
+    .adizes-box{
+      aspect-ratio: 1 / 1;
+      border: 2px solid var(--dark-blue);
+      border-radius: 12px;
+      font-size: 32px;
+      font-weight: 700;
+      text-align: center;
+      outline: none;
+      background: #fff;
+    }
+
+    .adizes-box:focus{
+      border-color: var(--mauve);
+    }
+
+    /* שורות למילוי */
+    .line-input{
+      width:100%;
+      border: none;
+      border-bottom: 2px solid var(--line);
+      padding: 10px 6px 8px;
+      font-size: 15px;
+      outline: none;
+      background: transparent;
+      margin-bottom: 10px;
+    }
+
+    .line-input:focus{
+      border-bottom-color: var(--mauve);
+    }
+
+    .numbered{
+      display:flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .row{
+      display:grid;
+      grid-template-columns: 36px 1fr;
+      gap: 10px;
+      align-items:end;
+    }
+
+    .num{
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .insights{
+      border: 2px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      background: #faf9fb;
+    }
+
+    /* כותרת תחתונה */
+    .footer{
+      margin-top: 36px;
+      padding-top: 14px;
+      border-top: 1px solid #E3DFE8;
+      text-align: center;
+      font-size: 13px;
+      color: var(--plum);
+      font-weight: 600;
+      line-height: 1.6;
+    }
+
+    /* הדפסה */
+    @media print{
+      body{ background:#fff; }
+      .page{ margin:0; padding:0; }
+      .sheet{ border-radius:0; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <div class="sheet">
+
+      <div class="banner">
+        רלוונטיות בעולם החדש
+      </div>
+
+      <div class="content">
+
+        <div class="section">
+          <div class="section-title">הפרופיל שלי לפי אדיג׳ס</div>
+          <div class="adizes">
+            <input class="adizes-box" maxlength="1" />
+            <input class="adizes-box" maxlength="1" />
+            <input class="adizes-box" maxlength="1" />
+            <input class="adizes-box" maxlength="1" />
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">הכישורים שלי</div>
+          <div class="numbered">
+            <div class="row"><div class="num">1.</div><input class="line-input"></div>
+            <div class="row"><div class="num">2.</div><input class="line-input"></div>
+            <div class="row"><div class="num">3.</div><input class="line-input"></div>
+            <div class="row"><div class="num">4.</div><input class="line-input"></div>
+            <div class="row"><div class="num">5.</div><input class="line-input"></div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">כישורים לפיתוח</div>
+          <div class="numbered">
+            <div class="row"><div class="num">1.</div><input class="line-input"></div>
+            <div class="row"><div class="num">2.</div><input class="line-input"></div>
+            <div class="row"><div class="num">3.</div><input class="line-input"></div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">תובנות מרכזיות</div>
+          <div class="insights">
+            <input class="line-input">
+            <input class="line-input">
+            <input class="line-input">
+            <input class="line-input">
+            <input class="line-input">
+            <input class="line-input">
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">בחודש הקרוב אשקיע בלמידה של</div>
+          <input class="line-input">
+          <input class="line-input">
+        </div>
+
+        <div class="footer">
+          סימה ביטון קצביץ – ייעוץ ארגוני | קריירה וכישורים בעולם החדש | פיתוח מנהלים.ות
+        </div>
+
+      </div>
+    </div>
+  </div>
+</body>
+</html>
